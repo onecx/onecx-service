@@ -4,12 +4,12 @@ dependencies:
   version: 0.4.0
 - name: onecx-service-redirect
   repository: oci://ghcr.io/onecx/charts
-  version: 1.4.0-rc.35
+  version: 1.4.0-rc.36
 - name: onecx-service-auth-bff
   repository: oci://ghcr.io/onecx/charts
   version: 0.2.0-rc.36
 - name: onecx-service-auth-ui
   repository: oci://ghcr.io/onecx/charts
   version: 0.2.0-rc.27
-digest: sha256:87fe9e51a93a2e7fd71f2f6477b355b7d8376fe79886786d26290b504054e5a8
-generated: "2026-12-09T21:34:17.260256834Z"
+digest: sha256:412b5d38f9603541322177f623c538bdf94b65d178da30c82d642f8b6ed12974
+generated: "2026-12-11T15:34:07.537187398Z"
