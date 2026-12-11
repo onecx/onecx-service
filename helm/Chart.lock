@@ -7,9 +7,9 @@ dependencies:
   version: 1.4.0-rc.36
 - name: onecx-service-auth-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 0.2.0-rc.36
+  version: 0.2.0-rc.37
 - name: onecx-service-auth-ui
   repository: oci://ghcr.io/onecx/charts
   version: 0.2.0-rc.27
-digest: sha256:412b5d38f9603541322177f623c538bdf94b65d178da30c82d642f8b6ed12974
-generated: "2026-12-11T15:34:07.537187398Z"
+digest: sha256:0e106fdf8bdf556bba8c57932accb8e88575cd63842c3b6303b9c5a0ea019e08
+generated: "2026-12-11T15:41:24.87740684Z"
