@@ -10,6 +10,6 @@ dependencies:
   version: 0.2.0-rc.39
 - name: onecx-service-auth-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 0.2.0-rc.28
-digest: sha256:47952143266d7618b5d28f14a9c459d996b6de5118254480cd4473dee3e8f3f3
-generated: "2026-12-19T13:02:58.319357249Z"
+  version: 0.2.0-rc.29
+digest: sha256:73d43d0371f10e3763ac60ad54fc887bc29365231b92547874ab7ab615bb3865
+generated: "2026-12-21T06:25:33.630951027Z"
